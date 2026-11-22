@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- `CONTRIBUTING.md`. Probes stay limited to a lab you control.
+
 ## [0.2.1] - 2026-10-24
 
 ### Changed

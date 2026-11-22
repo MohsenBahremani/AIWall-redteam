@@ -203,7 +203,7 @@ Optional: ship the same export into [AIWall-detections](https://github.com/Mohse
 
 ## Contributing
 
-DCO sign-off. Include scenario, expected control behavior, and OWASP/ATLAS mapping when adding attacks. Fake secrets only.
+See [CONTRIBUTING.md](CONTRIBUTING.md). DCO sign-off. Include scenario, expected control behavior, and OWASP/ATLAS mapping when adding attacks. Fake secrets only.
 
 ## License
 
